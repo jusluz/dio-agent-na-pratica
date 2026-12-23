@@ -69,7 +69,6 @@ Quero construir: [um app para os pedidos do meu negócio].
 Programação: [nenhuma, o básico ou trabalho com isso].
 Objetivo: [tirar uma ideia do papel].
 ```
-
 ---
 
 ## Minha entrega
@@ -78,20 +77,20 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="1236" height="103" alt="image" src="https://github.com/user-attachments/assets/a662e7b3-3fc5-4ed1-a389-6418d5d7e985" />
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="1244" height="341" alt="image" src="https://github.com/user-attachments/assets/e730a685-4607-4595-9a36-5f42a417aac9" />
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="1234" height="238" alt="image" src="https://github.com/user-attachments/assets/d5d7c0d5-c1d5-4a6b-b7c7-d8c1b447b33b" />
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="1237" height="642" alt="image" src="https://github.com/user-attachments/assets/5d8406ea-5b1f-4481-af38-8ac18505c77a" />
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Foi uma experiencia muito boa. Em nenhum momento ele deixou a desejar, e mesmo diretamentona linha de comando tudo ficou bastante claro.
